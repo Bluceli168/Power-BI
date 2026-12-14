@@ -1,4 +1,4 @@
-# New York Flight Delays & Passenger Satisfaction | Power BI
+
 
 **Power BI · Key Influencers · Linear Regression · Forecasting · Anomaly Detection**
 
@@ -40,31 +40,43 @@ I combined 2021 flight records, airport and airline reference data, and a separa
 
 ### 1. Dataset Exploration
 
-<!-- Attach 01_Dataset_Exploration.png here. -->
+<img width="2400" height="1388" alt="01_Dataset_Exploration" src="https://github.com/user-attachments/assets/342292b4-c036-417f-8fdd-ba93770db872" />
+
 
 ### 2. Passenger Satisfaction Drivers
 
-<!-- Attach 02_Key_Influencers.png here. -->
+<img width="2400" height="1388" alt="02_Key_Influencers" src="https://github.com/user-attachments/assets/e565acb5-9940-441b-93cf-4a4f276dedce" />
+
+
 
 ### 3. Winter Delay Threshold
 
-<!-- Attach 03_Linear_Regression.png here. -->
+<img width="2400" height="2256" alt="03_Linear_Regression" src="https://github.com/user-attachments/assets/039c5349-f1c3-4049-84bd-7649a24bdc3f" />
+
+
 
 ### 4. Airport Oversight Groups
 
-<!-- Attach 04_Airport_Clusters.png here. -->
+<img width="2400" height="1818" alt="04_Airport_Clusters" src="https://github.com/user-attachments/assets/658f46f6-c10a-4700-ad71-f82310c99eb0" />
+
+
 
 ### 5. Delay Forecast and Anomalies
 
-<!-- Attach 05_Forecasting.png here. -->
+<img width="2400" height="1818" alt="05_Forecasting" src="https://github.com/user-attachments/assets/3afc905f-3dec-4064-9a73-0b73c914be3e" />
+
+
 
 ### 6. Flight Delay Predictions
 
-<!-- Attach 06_Flight_Prediction.png here. -->
+<img width="2400" height="1818" alt="06_Flight_Prediction" src="https://github.com/user-attachments/assets/f33b769e-16e0-4ad5-8b74-b65ce8e1f7c3" />
+
+
 
 ### 7. Conclusions
 
-<!-- Attach 07_Conclusions.png here. -->
+<img width="2400" height="1818" alt="07_Conclusions" src="https://github.com/user-attachments/assets/29663b58-b8a6-4742-b203-d80219e2d156" />
+
 
 ## Project files
 

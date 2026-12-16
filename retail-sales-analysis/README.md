@@ -25,27 +25,33 @@ The report combines transaction, product and customer data. A date table support
 
 ### 1. Landing page
 
-<!-- Attach 01_Landing_Page.png here. -->
+<img width="2400" height="1388" alt="01_Landing_Page" src="https://github.com/user-attachments/assets/7aa248b3-a042-4619-9e92-acd5f21cd328" />
+
 
 ### 2. Sales
 
-<!-- Attach 02_Sales.png here. -->
+<img width="2400" height="1818" alt="02_Sales" src="https://github.com/user-attachments/assets/827f42b4-3f43-4660-a5db-fd681b06ab81" />
+
 
 ### 3. Orders
 
-<!-- Attach 03_Orders.png here. -->
+<img width="2400" height="1818" alt="03_Orders" src="https://github.com/user-attachments/assets/c13f9a38-0d9a-4b87-bdf8-cbb452a9bd72" />
+
 
 ### 4. Customer analysis
 
-<!-- Attach 04_Customer_Analysis.png here. -->
+<img width="2400" height="1818" alt="04_Customer_Analysis" src="https://github.com/user-attachments/assets/b53eed03-acdc-4784-98f3-bef759e7a446" />
+
 
 ### 5. Key Influencer
 
-<!-- Attach 05_Key_Influencer.png here. -->
+<img width="2400" height="1818" alt="05_Key_Influencer" src="https://github.com/user-attachments/assets/4b7ec42c-bb54-467a-93dc-d69eac00b217" />
+
 
 ### 6. AI analysis
 
-<!-- Attach 06_AI_Analysis.png here. -->
+<img width="2400" height="1235" alt="06_AI_Analysis" src="https://github.com/user-attachments/assets/577719cb-486f-4782-8b98-8656c8d1f444" />
+
 
 **Try it.** Open the PBIX in Power BI Desktop. On **Sales**, right-click a product category and drill through to **Orders**. Review the transactions, then use **Clear All** on the Orders page to reset the view.
 
